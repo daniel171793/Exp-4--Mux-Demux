@@ -15,6 +15,7 @@ Boolean Functions
 <img width="575" height="65" alt="image" src="https://github.com/user-attachments/assets/04c2d90c-0b6b-4b35-b603-d0e10e1e4f00" />
 
 ## Design / RTL Program
+```
 module mux2to1 (
     input  wire A,      // input line 0
     input  wire B,      // input line 1
@@ -33,8 +34,8 @@ module demux1to2 (
     assign Y0 = (~S) & D;
     assign Y1 = S & D;
 endmodule
-
 ```
+
 ## **Testbench Program
 module tb4;
     reg  A, B, S, D;
@@ -146,8 +147,9 @@ The 2:1 Multiplexer and 1:2 Demultiplexer were realized using Verilog HDL:
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
-## Output
-<img width="1920" height="1080" alt="Screenshot (22)" src="https://github.com/user-attachments/assets/69774404-4fb9-4597-b162-9ca7370c70b8" />
+### Output
+
+<img width="1920" height="1080" alt="Screenshot (10)" src="https://github.com/user-attachments/assets/267a205a-4a48-48f6-9777-46f3afa9e6c2" />
 
 
 ## Viva-Voce Questions
